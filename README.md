@@ -81,8 +81,6 @@ Data Engineer trained through the **Information Technology Institute (ITI) – D
 
 <br/>
 
-*"Good data engineering is invisible: pipelines that just work, and data people can trust."*
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" alt="footer"/>
 
 </div>
